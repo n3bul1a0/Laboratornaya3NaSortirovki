@@ -5,6 +5,7 @@
 #include "simplesort.h"
 #include "exchangesort.h"
 #include "insertionsort.h"
+#include "selectionsort.h"
 
     int main() {
     const int N = 10;
@@ -29,6 +30,11 @@
     copyMas(src, Mass, N);
     insertionSort(Mass, N);
     printf("Sortirovka vstavkami: ");
+    printMas(Mass, N);
+
+    copyMas(src, Mass, N);
+    selectionSort(Mass, N);
+    printf("Sortirovka viborom: ");
     printMas(Mass, N);
 
     return 0;

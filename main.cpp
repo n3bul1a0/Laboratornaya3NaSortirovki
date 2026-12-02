@@ -4,6 +4,7 @@
 #include "utils.h"
 #include "simplesort.h"
 #include "exchangesort.h"
+#include "insertionsort.h"
 
     int main() {
     const int N = 10;
@@ -23,6 +24,11 @@
     copyMas(src, Mass, N);
     exchangesort(Mass, N);
     printf("Exchange Sort:   ");
+    printMas(Mass, N);
+
+    copyMas(src, Mass, N);
+    insertionSort(Mass, N);
+    printf("Sortirovka vstavkami: ");
     printMas(Mass, N);
 
     return 0;

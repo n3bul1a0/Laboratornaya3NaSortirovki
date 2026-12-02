@@ -7,6 +7,7 @@ SOURCES += \
         exchangesort.cpp \
         insertionsort.cpp \
         main.cpp \
+        mergesort.cpp \
         selectionsort.cpp \
         simplesort.cpp \
         utils.cpp
@@ -14,6 +15,7 @@ SOURCES += \
 HEADERS += \
     exchangesort.h \
     insertionsort.h \
+    mergesort.h \
     selectionsort.h \
     simplesort.h \
     utils.h

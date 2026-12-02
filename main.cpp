@@ -6,10 +6,12 @@
 #include "exchangesort.h"
 #include "insertionsort.h"
 #include "selectionsort.h"
+#include "mergesort.h"
+
 
     int main() {
     const int N = 10;
-    int src[N], Mass[N];
+        int src[N], Mass[N], Aux[N];
 
     srand(time(NULL));
     generateRandomMas(src, N);
@@ -35,6 +37,11 @@
     copyMas(src, Mass, N);
     selectionSort(Mass, N);
     printf("Sortirovka viborom: ");
+    printMas(Mass, N);
+
+    copyMas(src, Mass, N);
+    mergesort(Mass, Aux, 0, N - 1);
+    printf("Sortirovka sliyaniem: ");
     printMas(Mass, N);
 
     return 0;

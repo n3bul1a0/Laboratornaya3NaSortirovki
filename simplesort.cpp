@@ -1,10 +1,5 @@
 #include "simplesort.h"
-
-void swap(int* a, int* b) {
-    int t = *a;
-    *a = *b;
-    *b = t;
-}
+#include "utils.h"
 
 /* I.2. Простейшая сортировка */
 void simplesort(int *Mass, int n) {

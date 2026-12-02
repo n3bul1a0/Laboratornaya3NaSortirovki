@@ -1,11 +1,29 @@
 #include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+#include "utils.h"
+#include "simplesort.h"
 #include "exchangesort.h"
 
-int main()
-{
-    int Mass[10] = {1, 6, 7, 3, 9, 4, 5, 2, 8, 10};
-    exchangesort(Mass, 10);
-    for (int i = 0; i < 10; i++){
-        printf("%d ", Mass[i]);
-    }
+    int main() {
+    const int N = 10;
+    int src[N], Mass[N];
+
+    srand(time(NULL));
+    generateRandomMas(src, N);
+
+    printf("Ishodniy Mass:       ");
+    printMas(src, N);
+
+    copyMas(src, Mass, N);
+    simplesort(Mass, N);
+    printf("Simple Sort: ");
+    printMas(Mass, N);
+
+    copyMas(src, Mass, N);
+    exchangesort(Mass, N);
+    printf("Exchange Sort:   ");
+    printMas(Mass, N);
+
+    return 0;
 }

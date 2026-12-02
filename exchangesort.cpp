@@ -1,6 +1,5 @@
 #include "exchangesort.h"
-
-void swap(int* a, int* b);
+#include "utils.h"
 
 void exchangesort(int* Mass, int n) {
     for (int i = 0; i < n - 1; i++) {

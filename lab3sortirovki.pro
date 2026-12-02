@@ -6,8 +6,10 @@ CONFIG -= qt
 SOURCES += \
         exchangesort.cpp \
         main.cpp \
-        simplesort.cpp
+        simplesort.cpp \
+        utils.cpp
 
 HEADERS += \
     exchangesort.h \
-    simplesort.h
+    simplesort.h \
+    utils.h
